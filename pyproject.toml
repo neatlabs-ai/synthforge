@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "synthforge"
+version = "1.0.4"
+description = "Synthetic cybersecurity data generator — 88 data types, 6 attack scenarios, 8 export formats"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+    { name = "Randy Bator", email = "info@neatlabs.ai" },
+]
+keywords = [
+    "cybersecurity", "synthetic-data", "siem", "soc", "nist",
+    "cmmc", "threat-intelligence", "osint", "training-data",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Information Technology",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+# Core has zero required dependencies — runs on stdlib only
+dependencies = []
+
+[project.optional-dependencies]
+# GUI — install for the desktop application
+gui = ["customtkinter>=5.2"]
+# AI enrichment — install for GPT-4.1-nano narrative enrichment
+ai  = ["openai>=1.0"]
+# Install everything
+all = ["customtkinter>=5.2", "openai>=1.0"]
+
+[project.scripts]
+synthforge = "synthforge.__main__:main"
+
+[project.urls]
+Homepage    = "https://neatlabs.ai"
+Repository  = "https://github.com/neatlabs-ai/synthforge"
+Issues      = "https://github.com/neatlabs-ai/synthforge/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["synthforge*"]

@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+env/
+venv/
+.venv/
+pip-wheel-metadata/
+*.whl
+
+# Presets (may contain API keys — never commit)
+~/.synthforge_presets.json
+synthforge_presets.json
+*.presets.json
+
+# API keys and secrets
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Test outputs
+*.log
+*.csv
+*.json
+*.ndjson
+*.sql
+*.xml
+!tests/fixtures/**
+
+# Coverage
+.coverage
+htmlcov/
+.pytest_cache/
