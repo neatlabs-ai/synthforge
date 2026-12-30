@@ -111,7 +111,7 @@ class SynthForgeApp:
                                     bg=_cfg.TITLEBAR, fg=_cfg.ACCENT)
         self._title_logo.pack(anchor="w")
         self._title_sub = tk.Label(left,
-                                   text="NEATLABS™  ·  Security 360, LLC  ·  Service-Disabled Veteran-Owned",
+                                   text="NEATLABS™  ·  Security 360, LLC  ·  Veteran-Owned",
                                    font=("Segoe UI", 13),
                                    bg=_cfg.TITLEBAR, fg=_cfg.MUTED)
         self._title_sub.pack(anchor="w")
@@ -560,7 +560,7 @@ class SynthForgeApp:
                                     bg=_cfg.STATUSBAR, fg=_cfg.TEXT2)
         self._status_lbl.pack(side="left", padx=12)
         self._brand_lbl = tk.Label(self._statusbar,
-                                   text="NEATLABS™  SYNTHFORGE  ·  Security 360, LLC  ·  SDVOSB",
+                                   text="NEATLABS™  SYNTHFORGE  ·  Security 360, LLC  ·  VOSB",
                                    font=("Segoe UI", 13),
                                    bg=_cfg.STATUSBAR, fg=_cfg.MUTED)
         self._brand_lbl.pack(side="right", padx=14)
@@ -1107,7 +1107,7 @@ class SynthForgeApp:
         divider()
         heading("About SYNTHFORGE", "ℹ")
         gap(4)
-        para("SYNTHFORGE is an open-source tool by NEATLABS™ / Security 360, LLC — a Service-Disabled Veteran-Owned Small Business with 28+ years of federal cybersecurity practitioner experience.")
+        para("SYNTHFORGE is an open-source tool by NEATLABS™ / Security 360, LLC — a Veteran-Owned Small Business with 28+ years of federal cybersecurity practitioner experience.")
         gap(4)
         kv("GitHub",   "github.com/neatlabs-ai/synthforge")
         kv("Contact",  "info@neatlabs.ai")

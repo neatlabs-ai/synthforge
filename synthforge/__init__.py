@@ -1,6 +1,6 @@
 """
 SYNTHFORGE — Synthetic Data Generator
-NEATLABS™ | Security 360, LLC | Service-Disabled Veteran-Owned Small Business
+NEATLABS™ | Security 360, LLC | Veteran-Owned Small Business
 
 Public API surface for library / programmatic use:
 

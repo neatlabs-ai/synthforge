@@ -174,7 +174,7 @@ footer{{padding:16px 30px;color:#4a5580;font-size:10px;border-top:1px solid #1e2
   <tbody>{rows}</tbody>
 </table>
 </div>
-<footer>SYNTHFORGE by NEATLABS&#x2122; | Security 360, LLC | Service-Disabled Veteran-Owned Small Business</footer>
+<footer>SYNTHFORGE by NEATLABS&#x2122; | Security 360, LLC | Veteran-Owned Small Business</footer>
 </body>
 </html>"""
 

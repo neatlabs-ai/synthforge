@@ -1,12 +1,12 @@
 # ⚡ SYNTHFORGE
 
 **Synthetic Cybersecurity Data Generator**
-by [NEATLABS™](https://neatlabs.ai) | Security 360, LLC | Service-Disabled Veteran-Owned Small Business
+by [NEATLABS™](https://neatlabs.ai) | Security 360, LLC | Veteran-Owned Small Business
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-00c8ff.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://python.org)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)]()
-[![SDVOSB](https://img.shields.io/badge/SDVOSB-Verified-green.svg)](https://neatlabs.ai)
+[![VOSB](https://img.shields.io/badge/VOSB-Verified-green.svg)](https://neatlabs.ai)
 
 ---
 
@@ -220,7 +220,7 @@ MIT — see [LICENSE](LICENSE)
 
 ## About NEATLABS™
 
-NEATLABS™ is a platform portfolio by Security 360, LLC — a Service-Disabled Veteran-Owned Small Business (SDVOSB) with 14 years of continuous operation and 28+ years of federal cybersecurity practitioner experience.
+NEATLABS™ is a platform portfolio by Security 360, LLC — a Veteran-Owned Small Business (VOSB) with 14 years of continuous operation and 28+ years of federal cybersecurity practitioner experience.
 
 **Contact:** info@neatlabs.ai | [linkedin.com/in/randy-b-84aa6731](https://linkedin.com/in/randy-b-84aa6731) | Upper Marlboro, MD
 
